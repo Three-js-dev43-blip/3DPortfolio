@@ -1,5 +1,7 @@
+import Tilt3D from './Tilt3D'
+
 const ProjectCard = ({ name, desc, github, img, simple }) => {
-  return (
+  const cardContent = (
     <div
       className={`bg-gray-900 text-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center transition-all duration-300 ${simple ? 'p-2 rounded-md shadow-none text-sm flex-row gap-2 text-left' : ''}`}
     >
@@ -20,6 +22,12 @@ const ProjectCard = ({ name, desc, github, img, simple }) => {
       )}
     </div>
   )
+
+  if (simple) {
+    return cardContent
+  }
+
+  return <Tilt3D>{cardContent}</Tilt3D>
 }
 
 export default ProjectCard

@@ -17,6 +17,8 @@ import ServicesSection from './components/ServicesSection'
 import SkillsSection from './components/SkillsSection'
 import ScrollToTop from './components/Scroll'
 import CoreProject from './components/CoreProject'
+import Background3D from './components/Background3D'
+
 function HomePage() {
   return (
     <>
@@ -47,6 +49,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <Background3D />
       <Navbar />
 
       <Routes>
